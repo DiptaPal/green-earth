@@ -1,0 +1,22 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+.bg-primary {
+    background-color: #15803d;
+}
+.text-primary {
+    color: #1f2937;
+}
+.primary-btn {
+    background-color: #facc15;
+    color: #15803d;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+}
+.active {
+    background-color: #15803d;
+    color: #fff;
+}
